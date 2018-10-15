@@ -1,4 +1,6 @@
 Welcome to the integrator wiki!
+
+# Overview
 This device acts as a front end signal conditioner for guitar pickup measurements. It features an adjustable high impedance input circuit, preamplifier, an integration function, and a line driver amplifier. These are implemented with a single quad JFET operational amplifier. It is designed to be used with a PC sound card or PC oscilloscope and measurement software.
 
 Electrically, a pickup has an LCR circuit response, which can be determined either by directly measuring the two terminal impedance, or by measuring the output response when an external magnetic excitation signal is applied. This system uses an excitation coil. I use about 50 turns of AWG#26 magnet wire on a humbucker bobbin, but any similar coil should work. The coil is placed in proximity to the pickup under test, and the pickup is connected to the integrator board input.
@@ -22,6 +24,8 @@ The peak frequency of the inductance test (here 900Hz) can be used to approximat
 When values from the plot are entered into an analysis spreadsheet, along with the DC resistance, the pickup capacitance, inductance, and estimates of the eddy current losses can be calculated:
 
 ![](https://github.com/KenWillmott/integrator/blob/master/spreadsheet.png)
+
+# Device Electronics
 
 Here is the integrator device schematic:
 

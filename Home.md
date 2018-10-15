@@ -5,3 +5,10 @@ Electrically, a pickup has an LCR circuit response, which can be determined eith
 
 Here is a typical test system:
 ![](https://github.com/KenWillmott/integrator/blob/master/advanced_measurement_3.png)
+
+A Bode plot (frequency vs. amplitude) is produced for the three positions of the input load switch:
+1. no load (actually 11M ohm and about 10pF)
+2. loaded (200k ohm, 470pF)
+3. inductance test load (11M ohm, 4700pF)
+![](https://github.com/KenWillmott/integrator/blob/master/Spectrum.png)
+The amplitude response of the tester diminishes gradually below 100Hz, and details over 10kHz rarely matter, so the results are usually presented for 100Hz-10kHz.

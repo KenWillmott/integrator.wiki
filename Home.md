@@ -20,3 +20,5 @@ The amplitude response of the tester diminishes gradually below 100Hz, and detai
 The peak frequency of the inductance test (here 900Hz) can be used to approximate the inductance value, as the pickup internal capacitance is swamped by the 4700pF test load. The unloaded plot can be examined to determine resonant frequency, inherent Q and eddy current losses. The loaded plot (light blue) approximates how the pickup will respond in an actual guitar circuit, because the 200k/470pF test load simulates a volume/tone control and cable combination.
 
 When values from the plot are entered into an analysis spreadsheet, along with the DC resistance, the pickup capacitance, inductance, and estimates of the eddy current losses can be calculated:
+
+![](https://github.com/KenWillmott/integrator/blob/master/spreadsheet.png)

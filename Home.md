@@ -21,4 +21,4 @@ The peak frequency of the inductance test (here 900Hz) can be used to approximat
 
 When values from the plot are entered into an analysis spreadsheet, along with the DC resistance, the pickup capacitance, inductance, and estimates of the eddy current losses can be calculated:
 
-
+![](https://github.com/KenWillmott/integrator/blob/master/spreadsheet.png)

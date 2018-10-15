@@ -10,8 +10,11 @@ A Bode plot (frequency vs. amplitude) is produced for the three positions of the
 1. no load (actually 11M ohm and about 10pF)
 2. loaded (200k ohm, 470pF)
 3. inductance test load (11M ohm, 4700pF)
+
 ![](https://github.com/KenWillmott/integrator/blob/master/Spectrum.png)
 
 The amplitude response of the tester diminishes gradually below 100Hz, and details over 10kHz rarely matter, so the results are usually presented for 100Hz-10kHz:
+
 ![](https://github.com/KenWillmott/integrator/blob/master/Spectrum_detail.png)
+
 The peak frequency of the inductance test (here 900Hz) can be used to approximate the inductance value, as the pickup internal capacitance is swamped by the 4700pF test load. The unloaded plot can be examined to determine resonant frequency, inherent Q and eddy current losses. The loaded plot (light blue) approximates how the pickup will respond in an actual guitar circuit, because the 200k/470pF test load simulates a volume/tone control and cable combination.

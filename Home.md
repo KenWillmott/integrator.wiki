@@ -42,3 +42,9 @@ IC1A is a post amplifier and output line driver.
 The gain through the circuit stages was determined by direct experimentation with pickup readings. The signal level after the -20.8dB loss through the high impedance network is either passed to the integrator or amplified by 20 dB, in which case the gain is -0.8dB. The integrator gain varies with frequency, but has unity gain at 884 Hz. The post amplifier has a gain of 33.5dB to restore normal audio levels because the integrator gain is deliberately kept low to increase dynamic range and minimize signal clipping. The preamplifier gain switch is provided to accommodate pickups with different output levels.
 
 The Linear Technologies LT1058 IC was found to perform well, and is the preferred part. However, other FET op amps such as the more common TL084 can be substituted with a slight degradation in accuracy at high frequencies.
+
+# Specifications
+
+Supply voltage: 12V, 2.1mm DC jack
+Input impedance: 11M ohm, 10pF
+Output impedance: 10k nominal (line audio)

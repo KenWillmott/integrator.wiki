@@ -46,5 +46,7 @@ The Linear Technologies LT1058 IC was found to perform well, and is the preferre
 # Specifications
 
 Supply voltage: 12V, 2.1mm DC jack
+
 Input impedance: 11M ohm, 10pF
+
 Output impedance: 10k nominal (line audio)

@@ -6,6 +6,8 @@ This device acts as a front end signal conditioner for guitar pickup measurement
 Electrically, a pickup has an LCR circuit response, which can be determined either by directly measuring the two terminal impedance, or by measuring the output response when an external magnetic excitation signal is applied. This system uses an excitation coil. I use about 50 turns of AWG#26 magnet wire on a humbucker bobbin, but any similar coil should work. The coil is placed in proximity to the pickup under test, and the pickup is connected to the integrator board input.
 
 Here is a typical test system:
+![test bench view](https://github.com/KenWillmott/integrator/wiki)
+System diagram:
 ![](https://github.com/KenWillmott/integrator/blob/master/advanced_measurement_3.png)
 
 A Bode plot (frequency vs. amplitude) is produced for the three positions of the input load switch:

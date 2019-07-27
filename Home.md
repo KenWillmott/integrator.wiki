@@ -43,7 +43,7 @@ The gain through the circuit stages was determined by direct experimentation wit
 
 The Linear Technologies LT1058 IC was found to perform well, and is the preferred part. However, other FET op amps such as the more common TL084 can be substituted with a slight degradation in accuracy at high frequencies.
 
-The integrator bypass switch introduces some instability in the preamplifier section, because of the effect that the extremely high impedance has on the op amp internal feedback loop compensation, when the large capacitive load of the output cable is connected to directly to the op amp output. Consequently, the bypass setting is only useful for performing calibration, which can be performed reliably in spite of this problem, by using the high gain setting which is more stable. The output driver amp IC1A can not be used as a buffer for this because the gain is too high. Thus, if the device must be used without the integration function, board modifications or re-design is necessary.
+The integrator bypass switch introduces some instability in the preamplifier section, because of the effect that the extremely high impedance has on the op amp internal feedback loop compensation, when the large capacitive load of the output cable is connected to directly to the IC1C op amp output. Consequently, the bypass setting is only useful for performing calibration, which can be performed reliably in spite of this problem, by using the high gain setting which is more stable. The output driver amp IC1A can not be used as a buffer for this because the gain is too high. Thus, if the device must be used without the integration function, board modifications or re-design is necessary.
 
 # Specifications
 

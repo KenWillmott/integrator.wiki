@@ -54,3 +54,7 @@ Supply voltage: 12V, 2.1mm DC jack
 Input impedance: 11M ohm, 10pF
 
 Output impedance: 10k nominal (line audio)
+
+# Documents
+* [Operation Manual](https://github.com/KenWillmott/integrator/blob/master/V5.8_Integrator_Manual.pdf)
+* [Device Assembly Manual](https://github.com/KenWillmott/integrator/blob/master/V5.8_assembly.pdf)

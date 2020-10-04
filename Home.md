@@ -11,9 +11,9 @@ System diagram:
 ![](https://github.com/KenWillmott/integrator/blob/master/advanced_measurement_3.png)
 
 A Bode plot (frequency vs. amplitude) is produced for the three positions of the input load switch:
-1. no load (actually 11M ohm and about 10pF)
+1. no load (actually 10M ohm and about 10pF)
 2. loaded (200k ohm, 470pF)
-3. inductance test load (11M ohm, 4700pF)
+3. inductance test load (10M ohm, 4700pF)
 
 ![](https://github.com/KenWillmott/integrator/blob/master/Spectrum.png)
 
@@ -21,7 +21,7 @@ The amplitude response of the tester diminishes gradually below 100Hz, and detai
 
 ![](https://github.com/KenWillmott/integrator/blob/master/Spectrum_detail.png)
 
-The peak frequency of the inductance test (here 900Hz) can be used to approximate the inductance value, as the pickup internal capacitance is swamped by the 4700pF test load. The unloaded plot can be examined to determine resonant frequency, inherent Q and eddy current losses. The loaded plot (light blue) approximates how the pickup will respond in an actual guitar circuit, because the 200k/470pF test load simulates a volume/tone control and cable combination.
+The peak frequency of the inductance test (here 900Hz) can be used to approximate the inductance value, as the pickup internal capacitance is swamped by the 4700pF test load. The unloaded plot can be examined to determine resonant frequency, inherent Q and eddy current losses. The loaded plot (light blue) approximates how the pickup will respond in an actual guitar circuit, because the 200k/470pF test load simulates a volume/tone control and cable combination. For more accurate measurements of inductance, an LCR meter is recommended because it can measure at 100/120Hz where the eddy losses are less significant. However the approximate reading can be useful if a meter is not available, or if a comparative measurement between two pickups is all that is needed.
 
 When values from the plot are entered into an analysis spreadsheet, along with the DC resistance, the pickup capacitance, inductance, and estimates of the eddy current losses can be calculated:
 

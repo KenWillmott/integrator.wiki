@@ -49,7 +49,7 @@ The integrator bypass switch introduces some instability in the preamplifier sec
 
 # Specifications
 
-Dimensions: 11 x 6 x 3mm, 4.5" x 2.25" x 1.25"
+Dimensions: 11 x 6 x 3mm, 4.5" x 2.25" x 1.25"<br>
 Supply voltage: 12V, 5.5mm x 2.1mm DC jack - center conductor (+), sleeve (-)
 Input impedance: 10M ohm, 10pF
 Output impedance: 10k nominal (line audio)

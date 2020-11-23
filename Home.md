@@ -50,12 +50,10 @@ The integrator bypass switch introduces some instability in the preamplifier sec
 # Specifications
 
 Dimensions: 11 x 6 x 3mm, 4.5" x 2.25" x 1.25"
-
 Supply voltage: 12V, 5.5mm x 2.1mm DC jack - center conductor (+), sleeve (-)
-
 Input impedance: 10M ohm, 10pF
-
 Output impedance: 10k nominal (line audio)
+Frequency Response: 1000Hz - 20,000Hz +/- 0.1dB, 100Hz - 30,000Hz +/- 0.5dB
 
 # Documents
 * [Operation Manual](https://github.com/KenWillmott/integrator/blob/master/V5.8_Integrator_Manual.pdf)
